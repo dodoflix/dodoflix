@@ -16,10 +16,3 @@
 [![Streak](https://streak-stats.demolab.com?user=dodoflix&background=00000000&hide_border=true&stroke=444444&ring=888888&fire=888888&currStreakNum=888888&sideNums=888888&currStreakLabel=888888&sideLabels=666666&dates=666666&card_width=495)](https://github.com/dodoflix)
 
 </div>
-
-
-<div align="center">
-
-[![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dodoflix&layout=compact&hide_border=true&bg_color=00000000&text_color=888888&title_color=888888&custom_title=languages+i+regret)](https://github.com/dodoflix?tab=repositories)
-
-</div>
